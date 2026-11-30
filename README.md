@@ -1,4 +1,4 @@
-This is a Mechatronics and Computational Physics final project with teacher Stephan Bracher made by 
+This is a Mechatronics and Computational Physics final project with teacher Stefan Bracher made by 
 Noor Zatara, Bayezid Sikder and Samuel Kuperhouse.
 It is a modification to a winter 2026 integrative project by 
 Fatima Zahra Boucif, Nada Boukhari, Mariam Elgarh and Sarah Meghdir.
